@@ -1,0 +1,33 @@
+/home/mctarja/Thesis/Data/fusion_analysis/longgf_results/HCT116_PacBio/HCT116.name_sorted.bam /home/mctarja/Thesis/Data/fusion_analysis/refs/gencode.v22.chr_patch_hapl_scaff.annotation.gtf 100 50 200 0
+Open sam file (/home/mctarja/Thesis/Data/fusion_analysis/longgf_results/HCT116_PacBio/HCT116.name_sorted.bam).
+Read sam file (/home/mctarja/Thesis/Data/fusion_analysis/longgf_results/HCT116_PacBio/HCT116.name_sorted.bam) for scanning multiple-mapped reads. 
+Handle =0 >> multi_map_reads.size=0 read_len_map.size=0 Time-elapsed=0
+Time consumed to read bam: 0.11s
+For all reads: reads=10903/10903(100.00) bases=17891919/18946049(94.44) ins=158189(0.83) del=169191(0.89)
+	 N10: 2201
+	 N20: 2000
+	 N30: 1886
+	 N40: 1840
+	 N50: 1764
+	 N60: 1703
+	 N70: 1632
+	 N80: 1517
+	 N90: 1408
+For mapped reads: bases=17891919/18946049(94.44) ins=158189(0.83) del=169191(0.89)
+	 N10: 2201
+	 N20: 2000
+	 N30: 1886
+	 N40: 1840
+	 N50: 1764
+	 N60: 1703
+	 N70: 1632
+	 N80: 1517
+	 N90: 1408
+
+# reads with multipe mapping = 36=37/10903(0.34)
+Open sam file (/home/mctarja/Thesis/Data/fusion_analysis/longgf_results/HCT116_PacBio/HCT116.name_sorted.bam).
+Read sam file (/home/mctarja/Thesis/Data/fusion_analysis/longgf_results/HCT116_PacBio/HCT116.name_sorted.bam) for gene fusion detection.
+Handle =0 _fg_cand.size()=0 Time-elapsed=0
+Time consumed to read bam: 0.12s
+Finish _fg_cand[_gene_pair=14
+Potential_fusion: 0 0

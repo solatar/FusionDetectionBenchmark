@@ -1,0 +1,488 @@
+LeftGene	LeftBiotype	LeftScore	LeftChromosome	LeftBreakpoint	RightGene	RightBiotype	RightScore	RightChromosome	RightBreakpoint	SupportingReads	FusionName	Class	Valid	Confidence	Reasons
+ANKFN1	protein_coding	1.00	chr17	56353836	CD2AP	protein_coding	1.00	chr6	47478675	35	ANKFN1-CD2AP	canonical	False	1.0	Failed to reconstruct fusion transcript
+AIF1L	protein_coding	1.00	chr3	12151235	SYN2	protein_coding	1.00	chr9	131096658	28	AIF1L-SYN2	canonical	True	1.0	
+MNAT1	protein_coding	1.00	chr4	81471235	RASGEF1B	protein_coding	1.00	chr14	60734759	24	MNAT1-RASGEF1B	canonical	True	1.0	
+MED23	protein_coding	0.88	chr6	131628242	PEX7	protein_coding	1.00	chr6	136822591	24	MED23-PEX7	canonical	True	1.0	
+NEU3	protein_coding	1.00	chr11	74989019	PEMT	protein_coding	1.00	chr17	17505910	24	NEU3-PEMT	canonical	True	1.0	
+SPATA16	protein_coding	0.93	chr3	173141234	THOC5	protein_coding	1.00	chr22	29508170	23	SPATA16-THOC5	canonical	True	1.0	
+ITM2B	protein_coding	1.00	chr5	134559828	JADE2	protein_coding	1.00	chr13	48233502	23	ITM2B-JADE2	canonical	True	1.0	
+CYP27B1	protein_coding	1.00	chr12	64713450	GNS	protein_coding	1.00	chr12	57765023	23	CYP27B1-GNS	canonical	True	1.0	
+B9D2	protein_coding	1.00	chr19	1495468	REEP6	protein_coding	1.00	chr19	41354635	23	B9D2-REEP6	canonical	True	1.0	
+DMAC2	protein_coding	1.00	chr13	20777331	XPO4	protein_coding	1.00	chr19	41438329	22	DMAC2-XPO4	canonical	True	1.0	
+CAMK2G	protein_coding	1.00	chr13	73693869	KLF12	protein_coding	1.00	chr10	73815854	22	CAMK2G-KLF12	canonical	True	1.0	
+CHEK2	protein_coding	1.00	chr22	29554024	THOC5	protein_coding	1.00	chr22	28687743	22	CHEK2-THOC5	canonical	True	1.0	
+PARVB	protein_coding	1.00	chr22	43972236	SAMM50	protein_coding	1.00	chr22	44024630	22	PARVB-SAMM50	canonical	False	1.0	Failed to reconstruct fusion transcript
+KCTD1	protein_coding	1.00	chr2	54526361	SPTBN1	protein_coding	1.00	chr18	26455755	21	KCTD1-SPTBN1	canonical	True	1.0	
+NLRP5	protein_coding	1.00	chr19	56019342	RAB22A	protein_coding	1.00	chr20	58309991	21	NLRP5-RAB22A	canonical	True	1.0	
+AURKAIP1	protein_coding	1.00	chr1	1311600	INTS11	protein_coding	1.00	chr1	1375175	20	AURKAIP1-INTS11	canonical	True	1.0	
+PBX1	protein_coding	1.00	chr1	219928556	SLC30A10	protein_coding	1.00	chr1	164559212	20	PBX1-SLC30A10	canonical	True	1.0	
+MRPL14	protein_coding	1.00	chr6	44149965	TMEM63B	protein_coding	1.00	chr6	44126022	20	MRPL14-TMEM63B	canonical	True	1.0	
+BLM	protein_coding	1.00	chr15	90751785	RCCD1	protein_coding	1.00	chr15	90956343	20	BLM-RCCD1	canonical	True	1.0	
+ENDOV	protein_coding	1.00	chr17	39864312	IKZF3	protein_coding	1.00	chr17	80415480	20	ENDOV-IKZF3	canonical	True	1.0	
+BTBD2	protein_coding	1.00	chr19	2015858	NIFK	protein_coding	1.00	chr2	121726972	20	BTBD2-NIFK	canonical	False	1.0	Failed to reconstruct fusion transcript
+NEK7	protein_coding	1.00	chr1	220272452	RAB3GAP2	protein_coding	1.00	chr1	198156994	19	NEK7-RAB3GAP2	canonical	True	1.0	
+PEMT	protein_coding	1.00	chr17	17972400	TOM1L2	protein_coding	1.00	chr17	17505563	19	PEMT-TOM1L2	canonical	True	1.0	
+ALDH3A1	protein_coding	1.00	chr22	36366356	MYH9	protein_coding	1.00	chr17	19738039	19	ALDH3A1-MYH9	canonical	True	1.0	
+HDDC2	protein_coding	1.00	chr1	70232268	SRSF11	protein_coding	1.00	chr6	125275840	18	HDDC2-SRSF11	canonical	True	1.0	
+HERPUD1	protein_coding	1.00	chr2	43596022	THADA	protein_coding	1.00	chr16	56931056	18	HERPUD1-THADA	canonical	True	1.0	
+PEX5L	protein_coding	1.00	chr3	179974210	SLC25A36	protein_coding	1.00	chr3	140941836	18	PEX5L-SLC25A36	canonical	True	1.0	
+IQCJ	protein_coding	1.00	chr3	159262682	SCHIP1	protein_coding	1.00	chr3	159764444	18	IQCJ-SCHIP1	canonical	True	1.0	
+LEAP2	protein_coding	1.00	chr5	134896423	TXNDC15	protein_coding	1.00	chr5	132874254	18	LEAP2-TXNDC15	canonical	False	1.0	Failed to reconstruct fusion transcript
+CCND3	protein_coding	1.00	chr6	33271984	VPS52	protein_coding	1.00	chr6	41934951	18	CCND3-VPS52	canonical	True	1.0	
+CCDC91	protein_coding	1.00	chr6	123636949	TRDN	protein_coding	1.00	chr12	28190435	18	CCDC91-TRDN	canonical	True	1.0	
+PAX5	protein_coding	1.00	chr9	37034267	PTPA	protein_coding	1.00	chr9	129111268	18	PAX5-PTPA	canonical	True	1.0	
+PCID2	protein_coding	1.00	chr13	113495502	TMCO3	protein_coding	1.00	chr13	113177866	18	PCID2-TMCO3	canonical	True	1.0	
+HSP90AA1	protein_coding	1.00	chr14	102087773	PTPN12	protein_coding	0.67	chr7	77537295	18	HSP90AA1-PTPN12	canonical	True	1.0	
+FAM53A	protein_coding	1.00	chr22	41244780	RANGAP1	protein_coding	1.00	chr4	1655574	18	FAM53A-RANGAP1	canonical	True	1.0	
+FBXO42	protein_coding	1.00	chr1	16352461	SMAP2	protein_coding	1.00	chr1	40373726	17	FBXO42-SMAP2	canonical	True	1.0	
+ABI3BP	protein_coding	1.00	chr3	100993514	KLF15	protein_coding	1.00	chr3	126342643	17	ABI3BP-KLF15	canonical	True	1.0	
+BRAF	protein_coding	1.00	chr7	140924927	FAM114A2	protein_coding	1.00	chr5	153992445	17	BRAF-FAM114A2	canonical	True	1.0	
+BCKDHB	protein_coding	1.00	chr6	80010812	TTK	protein_coding	0.85	chr6	80106831	17	BCKDHB-TTK	canonical	True	1.0	
+EGFR	protein_coding	1.00	chr7	55198864	GNS	protein_coding	1.00	chr12	64720023	17	EGFR-GNS	canonical	True	1.0	
+NCAM2	protein_coding	1.00	chr9	74660616	RORB	protein_coding	0.86	chr21	20998543	17	NCAM2-RORB	canonical	True	1.0	
+MFSD14B	protein_coding	1.00	chr9	94085250	PTPDC1	protein_coding	1.00	chr9	94374956	17	MFSD14B-PTPDC1	canonical	True	1.0	
+B2M	protein_coding	1.00	chr15	50277257	GABPB1	protein_coding	1.00	chr15	44717134	17	B2M-GABPB1	canonical	True	1.0	
+GAMT	protein_coding	1.00	chr19	1107638	SBNO2	protein_coding	1.00	chr19	1401003	17	GAMT-SBNO2	canonical	True	1.0	
+PSMD8	protein_coding	1.00	chr19	3728432	TJP3	protein_coding	1.00	chr19	38375455	17	PSMD8-TJP3	canonical	True	1.0	
+MYO1F	protein_coding	1.00	chr19	8577441	VAV1	protein_coding	1.00	chr19	6772708	17	MYO1F-VAV1	canonical	True	1.0	
+ECSIT	protein_coding	1.00	chr3	49724294	IP6K1	protein_coding	1.00	chr19	11513922	16	ECSIT-IP6K1	canonical	True	1.0	
+ALAS1	protein_coding	1.00	chr3	52212627	HHEX	protein_coding	1.00	chr10	92693695	16	ALAS1-HHEX	canonical	False	1.0	Failed to reconstruct fusion transcript
+PDLIM4	protein_coding	1.00	chr5	132266463	SLC22A4	protein_coding	1.00	chr5	132294854	16	PDLIM4-SLC22A4	canonical	True	1.0	
+SIRPB2	protein_coding	1.00	chr7	67117617	TYW1	protein_coding	1.00	chr20	1478803	16	SIRPB2-TYW1	canonical	False	1.0	Failed to reconstruct fusion transcript
+DHX37	protein_coding	1.00	chr12	124324415	NCOR2	protein_coding	1.00	chr12	124980494	16	DHX37-NCOR2	canonical	True	1.0	
+CALM1	protein_coding	1.00	chr14	90401259	JPT1	protein_coding	1.00	chr17	75135662	16	CALM1-JPT1	canonical	True	1.0	
+NCK2	protein_coding	1.00	chr16	56748232	NUP93	protein_coding	1.00	chr2	105745179	16	NCK2-NUP93	canonical	True	1.0	
+MAP2K4	protein_coding	1.00	chr17	12125371	NIPSNAP1	protein_coding	1.00	chr22	29561506	16	MAP2K4-NIPSNAP1	canonical	True	1.0	
+NT5M	protein_coding	1.00	chr17	49362233	ZNF652	protein_coding	1.00	chr17	17303372	16	NT5M-ZNF652	canonical	True	1.0	
+TRIM37	protein_coding	1.00	chr17	58982651	ZNF385D	protein_coding	1.00	chr3	22372711	16	TRIM37-ZNF385D	canonical	True	1.0	
+SMARCD2	protein_coding	1.00	chr17	63842684	VMP1	protein_coding	1.00	chr17	59764970	16	SMARCD2-VMP1	canonical	True	1.0	
+AKT2	protein_coding	1.00	chr19	40233761	YIF1B	protein_coding	1.00	chr19	38309265	16	AKT2-YIF1B	canonical	True	1.0	
+ERG	protein_coding	1.00	chr21	38498477	GUCA2A	protein_coding	1.00	chr1	42162690	16	ERG-GUCA2A	canonical	True	1.0	
+EYA3	protein_coding	1.00	chr1	27973580	TMEM61	protein_coding	1.00	chr1	54991831	15	EYA3-TMEM61	canonical	True	1.0	
+SNRNP40	protein_coding	1.00	chr1	31816021	SPOCD1	protein_coding	0.92	chr1	31259568	15	SNRNP40-SPOCD1	canonical	True	1.0	
+HINT1	protein_coding	1.00	chr3	48403852	PLXNB1	protein_coding	1.00	chr5	131162818	15	HINT1-PLXNB1	canonical	False	1.0	Failed to reconstruct fusion transcript
+ANGPT2	protein_coding	1.00	chr8	6563245	MAK16	protein_coding	1.00	chr8	33488562	15	ANGPT2-MAK16	canonical	True	1.0	
+ASAP1	protein_coding	1.00	chr8	130052723	RIMS2	protein_coding	1.00	chr8	104251598	15	ASAP1-RIMS2	canonical	True	1.0	
+BAD	protein_coding	1.00	chr11	64269829	TRMT112	protein_coding	1.00	chr11	64317348	15	BAD-TRMT112	canonical	True	1.0	
+ITGA6	protein_coding	1.00	chr12	109481745	UBE3B	protein_coding	1.00	chr2	172428463	15	ITGA6-UBE3B	canonical	True	1.0	
+GPHN	protein_coding	1.00	chr14	66681107	PELI2	protein_coding	1.00	chr14	56118661	15	GPHN-PELI2	canonical	True	1.0	
+PSMD11	protein_coding	1.00	chr17	32464517	SPNS2	protein_coding	1.00	chr17	4499262	15	PSMD11-SPNS2	canonical	True	1.0	
+ELOF1	protein_coding	1.00	chr19	11551317	RDH8	protein_coding	1.00	chr19	10020807	15	ELOF1-RDH8	canonical	True	1.0	
+MPND	protein_coding	1.00	chr19	16121751	RAB8A	protein_coding	1.00	chr19	4343863	15	MPND-RAB8A	canonical	True	1.0	
+EYA3	protein_coding	1.00	chr19	29612118	POP4	protein_coding	1.00	chr1	27974105	15	EYA3-POP4	canonical	True	1.0	
+SCGB1C1	protein_coding	1.00	chr22	40410288	SGSM3	protein_coding	1.00	chr11	193925	15	SCGB1C1-SGSM3	canonical	True	1.0	
+STPG1	protein_coding	0.91	chr1	21678298	USP48	protein_coding	1.00	chr1	24379918	14	STPG1-USP48	canonical	True	1.0	
+CERS6	protein_coding	1.00	chr2	168247550	STK39	protein_coding	1.00	chr2	168456272	14	CERS6-STK39	canonical	True	1.0	
+EAPP	protein_coding	1.00	chr3	179706934	USP13	protein_coding	1.00	chr14	34516421	14	EAPP-USP13	canonical	True	1.0	
+LAP3	protein_coding	1.00	chr4	17583483	NTRK2	protein_coding	1.00	chr9	84670505	14	LAP3-NTRK2	canonical	True	1.0	
+MYB	protein_coding	1.00	chr6	135189788	UST	protein_coding	1.00	chr6	148747224	14	MYB-UST	canonical	True	1.0	
+PTPRD	protein_coding	1.00	chr9	8314246	RAC2	protein_coding	1.00	chr22	37231591	14	PTPRD-RAC2	canonical	True	1.0	
+ACER3	protein_coding	1.00	chr11	75888829	UVRAG	protein_coding	1.00	chr11	76861351	14	ACER3-UVRAG	canonical	False	1.0	Failed to reconstruct fusion transcript
+JAM3	protein_coding	1.00	chr11	134148819	SEC13	protein_coding	1.00	chr3	10305034	14	JAM3-SEC13	canonical	True	1.0	
+GLB1	protein_coding	1.00	chr11	134148819	JAM3	protein_coding	1.00	chr3	33033817	14	GLB1-JAM3	canonical	True	1.0	
+DTX3	protein_coding	1.00	chr12	19132393	PLEKHA5	protein_coding	1.00	chr12	57605281	14	DTX3-PLEKHA5	canonical	True	1.0	
+PTPRR	protein_coding	1.00	chr12	70638079	TPH2	protein_coding	1.00	chr12	72031275	14	PTPRR-TPH2	canonical	True	1.0	
+MYO1H	protein_coding	1.00	chr12	109393329	SFSWAP	protein_coding	1.00	chr12	131711707	14	MYO1H-SFSWAP	canonical	True	1.0	
+IREB2	protein_coding	1.00	chr15	78485839	LEO1	protein_coding	1.00	chr15	51965749	14	IREB2-LEO1	canonical	True	1.0	
+CRB3	protein_coding	1.00	chr19	5641593	SAFB	protein_coding	1.00	chr19	6464603	14	CRB3-SAFB	canonical	True	1.0	
+IGSF23	protein_coding	1.00	chr19	45034311	RELB	protein_coding	1.00	chr19	44636058	14	IGSF23-RELB	canonical	False	1.0	Failed to reconstruct fusion transcript
+EIF4ENIF1	protein_coding	1.00	chr22	31489584	LSS	protein_coding	1.00	chr21	46188141	14	EIF4ENIF1-LSS	canonical	True	1.0	
+GTSE1	protein_coding	1.00	chr22	46308162	MCAT	protein_coding	1.00	chr22	43132527	14	GTSE1-MCAT	canonical	True	1.0	
+MELTF	protein_coding	1.00	chr3	195863364	TNK2	protein_coding	1.00	chr3	197008623	13	MELTF-TNK2	canonical	True	1.0	
+GOLPH3	protein_coding	1.00	chr5	32124717	IKZF3	protein_coding	1.00	chr17	39792637	13	GOLPH3-IKZF3	canonical	True	1.0	
+ABLIM3	protein_coding	1.00	chr5	83052846	TMEM167A	protein_coding	1.00	chr5	149258289	13	ABLIM3-TMEM167A	canonical	True	1.0	
+DTNBP1	protein_coding	1.00	chr6	15663028	GPR146	protein_coding	1.00	chr7	1044555	13	DTNBP1-GPR146	canonical	True	1.0	
+DNAH8	protein_coding	1.00	chr6	38737068	NUDT3	protein_coding	1.00	chr6	34279789	13	DNAH8-NUDT3	canonical	True	1.0	
+TTBK1	protein_coding	1.00	chr6	43246604	ZNF311	protein_coding	1.00	chr6	28994954	13	TTBK1-ZNF311	canonical	True	1.0	
+ARFGEF3	protein_coding	1.00	chr6	138311510	TNNI3K	protein_coding	1.00	chr1	74271595	13	ARFGEF3-TNNI3K	canonical	True	1.0	
+CDC45	protein_coding	1.00	chr7	44831979	H2AZ2	protein_coding	1.00	chr22	19484103	13	CDC45-H2AZ2	canonical	True	1.0	
+BUD23	protein_coding	1.00	chr7	74748115	GTF2I	protein_coding	1.00	chr7	73697795	13	BUD23-GTF2I	canonical	True	1.0	
+RELN	protein_coding	1.00	chr7	103471789	SLC25A26	protein_coding	1.00	chr3	66377689	13	RELN-SLC25A26	canonical	True	1.0	
+CFTR	protein_coding	1.00	chr7	117504252	ELP4	protein_coding	1.00	chr11	31510314	13	CFTR-ELP4	canonical	True	1.0	
+DDX27	protein_coding	1.00	chr8	37700018	ZNF703	protein_coding	1.00	chr20	49224946	13	DDX27-ZNF703	canonical	True	1.0	
+FGFR1	protein_coding	1.00	chr8	38269704	NSD3	protein_coding	1.00	chr8	38429275	13	FGFR1-NSD3	canonical	True	1.0	
+NSD3	protein_coding	1.00	chr8	38382271	PPME1	protein_coding	1.00	chr11	74171289	13	NSD3-PPME1	canonical	True	1.0	
+FUT10	protein_coding	1.00	chr8	43182261	HGSNAT	protein_coding	1.00	chr8	33461372	13	FUT10-HGSNAT	canonical	True	1.0	
+TUT7	protein_coding	1.00	chr9	86287733	WIF1	protein_coding	1.00	chr12	65121043	13	TUT7-WIF1	canonical	True	1.0	
+CSTF3	protein_coding	1.00	chr11	33084585	HSP90AA1	protein_coding	1.00	chr14	102084722	13	CSTF3-HSP90AA1	canonical	True	1.0	
+FAM168A	protein_coding	1.00	chr11	73400809	RAB6D	protein_coding	1.00	chr2	131363161	13	FAM168A-RAB6D	canonical	True	1.0	
+ANO1	protein_coding	1.00	chr11	76451559	EMSY	protein_coding	1.00	chr11	70078935	13	ANO1-EMSY	canonical	False	1.0	Failed to reconstruct fusion transcript
+FAAH2	protein_coding	1.00	chr12	26224291	SSPN	protein_coding	1.00	chrX	57287256	13	FAAH2-SSPN	canonical	False	1.0	Failed to reconstruct fusion transcript
+ARPC3	protein_coding	1.00	chr12	110434967	TYROBP	protein_coding	1.00	chr19	35907693	13	ARPC3-TYROBP	canonical	True	1.0	
+DHCR24	protein_coding	1.00	chr15	39582193	THBS1	protein_coding	1.00	chr1	54851988	13	DHCR24-THBS1	canonical	True	1.0	
+SCAPER	protein_coding	1.00	chr15	62647275	TLN2	protein_coding	1.00	chr15	76348022	13	SCAPER-TLN2	canonical	True	1.0	
+DAPK2	protein_coding	0.85	chr15	63608618	HERC1	protein_coding	1.00	chr15	63983533	13	DAPK2-HERC1	canonical	True	1.0	
+MFGE8	protein_coding	1.00	chr15	88898713	RLBP1	protein_coding	1.00	chr15	89217397	13	MFGE8-RLBP1	canonical	True	1.0	
+AXIN2	protein_coding	1.00	chr17	65528562	EIF2AK2	protein_coding	1.00	chr2	37120713	13	AXIN2-EIF2AK2	canonical	False	1.0	Failed to reconstruct fusion transcript
+AFMID	protein_coding	1.00	chr17	78202704	TK1	protein_coding	1.00	chr17	78174131	13	AFMID-TK1	canonical	True	1.0	
+EIF3D	protein_coding	1.00	chr22	36529146	NF2	protein_coding	1.00	chr22	29603632	13	EIF3D-NF2	canonical	True	1.0	
+HMGCL	protein_coding	1.00	chr1	32826100	S100PBP	protein_coding	1.00	chr1	23802198	12	HMGCL-S100PBP	canonical	True	1.0	
+ARHGEF2	protein_coding	1.00	chr1	155978547	KHDC4	protein_coding	1.00	chr1	155913045	12	ARHGEF2-KHDC4	canonical	True	1.0	
+SMG5	protein_coding	1.00	chr1	156249224	TMEM79	protein_coding	1.00	chr1	156285279	12	SMG5-TMEM79	canonical	True	1.0	
+ARHGAP15	protein_coding	1.00	chr2	142918607	KYNU	protein_coding	1.00	chr2	143155480	12	ARHGAP15-KYNU	canonical	True	1.0	
+COL3A1	protein_coding	1.00	chr2	188998717	RPS4X	protein_coding	1.00	chrX	72273801	12	COL3A1-RPS4X	canonical	True	1.0	
+CSNK1G2	protein_coding	1.00	chr4	119627632	PDE5A	protein_coding	1.00	chr19	1969508	12	CSNK1G2-PDE5A	canonical	True	1.0	
+C4A	protein_coding	1.00	chr6	31997392	SAPCD1	protein_coding	1.00	chr6	31763916	12	C4A-SAPCD1	canonical	True	1.0	
+DPM1	protein_coding	1.00	chr6	158819364	EZR	protein_coding	1.00	chr20	50934870	12	DPM1-EZR	canonical	True	1.0	
+HABP2	protein_coding	1.00	chr8	97816054	LAPTM4B	protein_coding	1.00	chr10	113551859	12	HABP2-LAPTM4B	canonical	False	1.0	Failed to reconstruct fusion transcript
+EDF1	protein_coding	0.88	chr9	136546047	NOTCH1	protein_coding	1.00	chr9	136862122	12	EDF1-NOTCH1	canonical	True	1.0	
+ARHGAP44	protein_coding	1.00	chr17	12915900	NCOA4	protein_coding	1.00	chr10	46005116	12	ARHGAP44-NCOA4	canonical	True	1.0	
+DNAJC12	protein_coding	0.92	chr10	68282661	PBLD	protein_coding	1.00	chr10	67837932	12	DNAJC12-PBLD	canonical	True	1.0	
+CPB1	protein_coding	1.00	chr10	68959804	DDX21	protein_coding	1.00	chr3	148791901	12	CPB1-DDX21	canonical	False	1.0	Failed to reconstruct fusion transcript
+OLFML1	protein_coding	1.00	chr11	7485873	PPFIBP2	protein_coding	1.00	chr11	7539689	12	OLFML1-PPFIBP2	canonical	False	1.0	Failed to reconstruct fusion transcript
+COL2A1	protein_coding	1.00	chr12	48004475	HDAC7	protein_coding	1.00	chr12	47782722	12	COL2A1-HDAC7	canonical	True	1.0	
+ACVRL1	protein_coding	1.00	chr12	51908856	ARHGDIA	protein_coding	1.00	chr17	81868789	12	ACVRL1-ARHGDIA	canonical	False	1.0	Failed to reconstruct fusion transcript
+DCTN2	protein_coding	1.00	chr12	92929294	EEA1	protein_coding	1.00	chr12	57530059	12	DCTN2-EEA1	canonical	True	1.0	
+AACS	protein_coding	1.00	chr12	125128275	MAL	protein_coding	1.00	chr2	95053380	12	AACS-MAL	canonical	True	1.0	
+DACH1	protein_coding	1.00	chr13	71437966	KLF12	protein_coding	1.00	chr13	73845827	12	DACH1-KLF12	canonical	True	1.0	
+BAZ1A	protein_coding	1.00	chr14	34752731	NKX2-1	protein_coding	1.00	chr14	36519173	12	BAZ1A-NKX2-1	canonical	True	1.0	
+AAGAB	protein_coding	1.00	chr15	67181453	SMAD3	protein_coding	1.00	chr15	67236461	12	AAGAB-SMAD3	canonical	True	1.0	
+DYNC1LI2	protein_coding	1.00	chr16	66751609	TMEM117	protein_coding	1.00	chr12	43844623	12	DYNC1LI2-TMEM117	canonical	True	1.0	
+MYBBP1A	protein_coding	1.00	chr17	8631343	MYH10	protein_coding	1.00	chr17	4538904	12	MYBBP1A-MYH10	canonical	True	1.0	
+SPOP	protein_coding	1.00	chr17	29477661	TAOK1	protein_coding	1.00	chr17	49599285	12	SPOP-TAOK1	canonical	True	1.0	
+BCAS3	protein_coding	1.00	chr17	61084566	BCAS4	protein_coding	1.00	chr20	50795062	12	BCAS3-BCAS4	canonical	True	1.0	
+POLDIP3	protein_coding	1.00	chr22	42583721	TTLL1	protein_coding	1.00	chr22	43069431	12	POLDIP3-TTLL1	canonical	False	1.0	Failed to reconstruct fusion transcript
+ACOX1	protein_coding	1.00	chr17	75979164	ACTL8	protein_coding	1.00	chr1	17825765	11	ACOX1-ACTL8	canonical	True	1.0	
+LRRFIP1	protein_coding	1.00	chr2	237748363	UBE2F	protein_coding	1.00	chr2	237972246	11	LRRFIP1-UBE2F	canonical	True	1.0	
+CNOT10	protein_coding	1.00	chr3	32704810	GPD1L	protein_coding	1.00	chr3	32128076	11	CNOT10-GPD1L	canonical	True	1.0	
+ARHGEF3	protein_coding	1.00	chr3	56727420	SNX24	protein_coding	1.00	chr5	123007681	11	ARHGEF3-SNX24	canonical	True	1.0	
+ANKUB1	protein_coding	1.00	chr3	149517238	WWTR1	protein_coding	1.00	chr3	149791982	11	ANKUB1-WWTR1	canonical	False	1.0	Failed to reconstruct fusion transcript
+DGCR8	protein_coding	1.00	chr3	171063881	TNIK	protein_coding	1.00	chr22	20089309	11	DGCR8-TNIK	canonical	False	1.0	Failed to reconstruct fusion transcript
+PDGFRA	protein_coding	1.00	chr4	52590961	USP46	protein_coding	1.00	chr4	54295122	11	PDGFRA-USP46	canonical	True	1.0	
+CTNNA1	protein_coding	1.00	chr5	138761016	SIL1	protein_coding	1.00	chr5	138947165	11	CTNNA1-SIL1	canonical	True	1.0	
+CD2AP	protein_coding	1.00	chr6	35688839	FKBP5	protein_coding	1.00	chr6	47477790	11	CD2AP-FKBP5	canonical	True	1.0	
+LAMB4	protein_coding	1.00	chr6	144511122	UTRN	protein_coding	1.00	chr7	108030805	11	LAMB4-UTRN	canonical	True	1.0	
+NECAB1	protein_coding	1.00	chr8	90824714	TPD52	protein_coding	1.00	chr8	80036594	11	NECAB1-TPD52	canonical	True	1.0	
+FREM1	protein_coding	1.00	chr9	14734671	SLAMF7	protein_coding	1.00	chr1	160752734	11	FREM1-SLAMF7	canonical	False	1.0	Failed to reconstruct fusion transcript
+NANS	protein_coding	1.00	chr9	93230886	WNK2	protein_coding	1.00	chr9	98057062	11	NANS-WNK2	canonical	False	1.0	Failed to reconstruct fusion transcript
+PSAP	protein_coding	1.00	chr10	71816298	TSPAN8	protein_coding	1.00	chr12	71133885	11	PSAP-TSPAN8	canonical	False	1.0	Failed to reconstruct fusion transcript
+DLG2	protein_coding	1.00	chr11	82979980	RAB30	protein_coding	1.00	chr11	85626874	11	DLG2-RAB30	canonical	True	1.0	
+SPINT2	protein_coding	1.00	chr11	134224800	VPS26B	protein_coding	1.00	chr19	38264966	11	SPINT2-VPS26B	canonical	True	1.0	
+GLB1L2	protein_coding	1.00	chr11	134342753	KDM2A	protein_coding	0.43	chr11	67119917	11	GLB1L2-KDM2A	canonical	True	1.0	
+FGF9	protein_coding	1.00	chr13	21681040	SAE1	protein_coding	1.00	chr19	47131554	11	FGF9-SAE1	canonical	False	1.0	Failed to reconstruct fusion transcript
+CMBL	protein_coding	1.00	chr13	91908057	GPC5	protein_coding	1.00	chr5	10286354	11	CMBL-GPC5	canonical	True	1.0	
+MYO5A	protein_coding	1.00	chr15	52307285	NEDD4	protein_coding	1.00	chr15	55860508	11	MYO5A-NEDD4	canonical	True	1.0	
+DGCR2	protein_coding	1.00	chr17	5096373	ZFP3	protein_coding	1.00	chr22	19122127	11	DGCR2-ZFP3	canonical	True	1.0	
+CACNB1	protein_coding	1.00	chr17	38870101	LASP1	protein_coding	1.00	chr17	39173453	11	CACNB1-LASP1	canonical	True	1.0	
+OLFM2	protein_coding	1.00	chr19	9853718	TBC1D21	protein_coding	1.00	chr15	73882585	11	OLFM2-TBC1D21	canonical	False	1.0	Failed to reconstruct fusion transcript
+RTBDN	protein_coding	1.00	chr19	12699203	TNPO2	protein_coding	1.00	chr19	12829911	11	RTBDN-TNPO2	canonical	True	1.0	
+OCEL1	protein_coding	1.00	chr19	17228005	USE1	protein_coding	1.00	chr19	17219018	11	OCEL1-USE1	canonical	True	1.0	
+EXOSC5	protein_coding	0.40	chr19	39934626	FCGBP	protein_coding	1.00	chr19	41386375	11	EXOSC5-FCGBP	canonical	True	1.0	
+LILRB5	protein_coding	1.00	chr19	54173414	MBOAT7	protein_coding	1.00	chr19	54254559	11	LILRB5-MBOAT7	canonical	True	1.0	
+HCK	protein_coding	1.00	chr20	32071660	POFUT1	protein_coding	1.00	chr20	32208208	11	HCK-POFUT1	canonical	True	1.0	
+CDKN2A	protein_coding	1.00	chr20	34365456	ITCH	protein_coding	1.00	chr9	21967967	11	CDKN2A-ITCH	canonical	True	1.0	
+CDH4	protein_coding	1.00	chrX	77454155	FGF16	protein_coding	0.71	chr20	61252453	11	CDH4-FGF16	canonical	True	1.0	
+USP33	protein_coding	1.00	chr1	77564505	ZZZ3	protein_coding	1.00	chr1	77728295	10	USP33-ZZZ3	canonical	True	1.0	
+CEPT1	protein_coding	1.00	chr1	112688935	MOV10	protein_coding	1.00	chr1	111147646	10	CEPT1-MOV10	canonical	True	1.0	
+ARID4B	protein_coding	1.00	chr1	235166891	SCCPDH	protein_coding	1.00	chr1	246767195	10	ARID4B-SCCPDH	canonical	True	1.0	
+ALPL	protein_coding	1.00	chr2	159768626	MARCHF7	protein_coding	1.00	chr1	21577382	10	ALPL-MARCHF7	canonical	True	1.0	
+PTK2	protein_coding	1.00	chr2	173900774	SP3	protein_coding	1.00	chr8	140890543	10	PTK2-SP3	canonical	True	1.0	
+LMO2	protein_coding	1.00	chr3	152456361	MBNL1	protein_coding	1.00	chr11	33864603	10	LMO2-MBNL1	canonical	True	1.0	
+SCHIP1	protein_coding	1.00	chr3	177023320	TBL1XR1	protein_coding	1.00	chr3	159764640	10	SCHIP1-TBL1XR1	canonical	True	1.0	
+FNDC3B	protein_coding	1.00	chr3	170087584	PHC3	protein_coding	1.00	chr3	172397162	10	FNDC3B-PHC3	canonical	True	1.0	
+FNIP2	protein_coding	1.00	chr4	112646350	LARP7	protein_coding	0.90	chr4	158769232	10	FNIP2-LARP7	canonical	True	1.0	
+CLIC5	protein_coding	1.00	chr5	14481616	TRIO	protein_coding	1.00	chr6	45941547	10	CLIC5-TRIO	canonical	True	1.0	
+ADAMTS19	protein_coding	1.00	chr5	128988600	SLC27A6	protein_coding	1.00	chr5	129461099	10	ADAMTS19-SLC27A6	canonical	True	1.0	
+DDR1	protein_coding	1.00	chr6	30891478	MRPS18B	protein_coding	1.00	chr6	30625502	10	DDR1-MRPS18B	canonical	True	1.0	
+IBTK	protein_coding	1.00	chr6	82169988	NCK1	protein_coding	1.00	chr3	136866227	10	IBTK-NCK1	canonical	False	1.0	Failed to reconstruct fusion transcript
+CLVS1	protein_coding	1.00	chr8	61299677	TRAM1	protein_coding	1.00	chr8	70573233	10	CLVS1-TRAM1	canonical	True	1.0	
+PAQR3	protein_coding	1.00	chr8	98454633	STK3	protein_coding	1.00	chr4	78939040	10	PAQR3-STK3	canonical	True	1.0	
+PTPRD	protein_coding	1.00	chr9	8733945	RALGPS2	protein_coding	1.00	chr1	178746345	10	PTPRD-RALGPS2	canonical	False	1.0	Failed to reconstruct fusion transcript
+FOCAD	protein_coding	1.00	chr9	20916936	HABP4	protein_coding	1.00	chr9	96489981	10	FOCAD-HABP4	canonical	True	1.0	
+FRMD4A	protein_coding	1.00	chr10	13858913	XRCC5	protein_coding	0.86	chr2	216108117	10	FRMD4A-XRCC5	canonical	False	1.0	Failed to reconstruct fusion transcript
+ACTR3C	protein_coding	1.00	chr10	106956580	SORCS1	protein_coding	1.00	chr7	150247211	10	ACTR3C-SORCS1	canonical	True	1.0	
+CCDC83	protein_coding	1.00	chr11	21534514	NELL1	protein_coding	1.00	chr11	85919347	10	CCDC83-NELL1	canonical	True	1.0	
+B4GALT2	protein_coding	1.00	chr11	70355811	PPFIA1	protein_coding	1.00	chr1	43990296	10	B4GALT2-PPFIA1	canonical	True	1.0	
+PAK1	protein_coding	1.00	chr11	77322020	PDGFD	protein_coding	1.00	chr11	104163806	10	PAK1-PDGFD	canonical	True	1.0	
+GAB2	protein_coding	1.00	chr11	77878720	INTS4	protein_coding	1.00	chr11	78226182	10	GAB2-INTS4	canonical	False	1.0	Failed to reconstruct fusion transcript
+COPZ1	protein_coding	1.00	chr12	54348049	PPP1R1A	protein_coding	1.00	chr12	54588402	10	COPZ1-PPP1R1A	canonical	True	1.0	
+AVIL	protein_coding	1.00	chr12	57818734	NDUFA4L2	protein_coding	1.00	chr12	57234904	10	AVIL-NDUFA4L2	canonical	True	1.0	
+PPM1H	protein_coding	1.00	chr12	62643994	WIF1	protein_coding	1.00	chr12	65121021	10	PPM1H-WIF1	canonical	True	1.0	
+KDM2B	protein_coding	1.00	chr12	121429096	SNRNP35	protein_coding	1.00	chr12	123465694	10	KDM2B-SNRNP35	canonical	True	1.0	
+MAPKBP1	protein_coding	1.00	chr15	41821755	RPUSD2	protein_coding	1.00	chr15	40572948	10	MAPKBP1-RPUSD2	canonical	False	1.0	Failed to reconstruct fusion transcript
+ARHGAP17	protein_coding	1.00	chr16	24730254	TNRC6A	protein_coding	1.00	chr16	24919390	10	ARHGAP17-TNRC6A	canonical	True	1.0	
+HAP1	protein_coding	1.00	chr17	27878318	LYRM9	protein_coding	1.00	chr17	41731847	10	HAP1-LYRM9	canonical	True	1.0	
+PARD6G	protein_coding	1.00	chr17	29510992	TAOK1	protein_coding	1.00	chr18	80202710	10	PARD6G-TAOK1	canonical	True	1.0	
+ACACA	protein_coding	1.00	chr17	37084993	DDX52	protein_coding	1.00	chr17	37620803	10	ACACA-DDX52	canonical	True	1.0	
+FZR1	protein_coding	1.00	chr19	3434276	NFIC	protein_coding	1.00	chr19	3519230	10	FZR1-NFIC	canonical	True	1.0	
+ANGPTL4	protein_coding	1.00	chr19	11123344	LDLR	protein_coding	1.00	chr19	8373704	10	ANGPTL4-LDLR	canonical	True	1.0	
+CEACAM7	protein_coding	1.00	chr19	31274945	TSHZ3	protein_coding	1.00	chr19	41686859	10	CEACAM7-TSHZ3	canonical	True	1.0	
+BCAS3	protein_coding	1.00	chr20	47001428	EYA2	protein_coding	1.00	chr17	60678884	10	BCAS3-EYA2	canonical	False	1.0	Failed to reconstruct fusion transcript
+ARFGEF2	protein_coding	1.00	chr20	48952705	KRT10	protein_coding	1.00	chr17	40818739	10	ARFGEF2-KRT10	canonical	True	1.0	
+ANXA2	protein_coding	1.00	chr20	49938791	RNF114	protein_coding	1.00	chr15	60348289	10	ANXA2-RNF114	canonical	False	1.0	Failed to reconstruct fusion transcript
+ADNP	protein_coding	1.00	chr20	50890344	SLPI	protein_coding	1.00	chr20	45253465	10	ADNP-SLPI	canonical	False	1.0	Failed to reconstruct fusion transcript
+APOL2	protein_coding	0.89	chr22	43343370	SCUBE1	protein_coding	0.78	chr22	36226209	10	APOL2-SCUBE1	canonical	True	1.0	
+CAMTA1	protein_coding	1.00	chr1	7467827	WWTR1	protein_coding	1.00	chr3	149517477	9	CAMTA1-WWTR1	canonical	True	1.0	
+MX1	protein_coding	1.00	chr1	109223976	SARS1	protein_coding	1.00	chr21	41468942	9	MX1-SARS1	canonical	True	1.0	
+SARS1	protein_coding	1.00	chr1	109223976	TMPRSS2	protein_coding	1.00	chr21	41472313	9	SARS1-TMPRSS2	canonical	False	1.0	Failed to reconstruct fusion transcript
+GLUL	protein_coding	1.00	chr1	182392202	SEC61G	protein_coding	1.00	chr7	54752253	9	GLUL-SEC61G	canonical	True	1.0	
+EDARADD	protein_coding	1.00	chr1	236409215	LGALS8	protein_coding	1.00	chr1	236538917	9	EDARADD-LGALS8	canonical	True	1.0	
+CTRB2	protein_coding	1.00	chr2	79157003	REG3A	protein_coding	1.00	chr16	75206078	9	CTRB2-REG3A	canonical	True	1.0	
+POU1F1	protein_coding	1.00	chr2	179108802	SESTD1	protein_coding	1.00	chr3	87276321	9	POU1F1-SESTD1	canonical	True	1.0	
+ADAM23	protein_coding	1.00	chr2	206530884	RCC1	protein_coding	1.00	chr1	28531802	9	ADAM23-RCC1	canonical	True	1.0	
+ANXA1	protein_coding	1.00	chr3	48564073	COL7A1	protein_coding	1.00	chr9	73159450	9	ANXA1-COL7A1	canonical	True	1.0	
+EMC3	protein_coding	1.00	chr3	49359136	RHOA	protein_coding	1.00	chr3	9986506	9	EMC3-RHOA	canonical	True	1.0	
+CHCHD6	protein_coding	1.00	chr3	122806855	SLC49A4	protein_coding	1.00	chr3	126704240	9	CHCHD6-SLC49A4	canonical	True	1.0	
+GALNT7	protein_coding	1.00	chr4	146945853	TTC29	protein_coding	1.00	chr4	173247979	9	GALNT7-TTC29	canonical	True	1.0	
+FAT1	protein_coding	1.00	chr4	186587795	NTRK3	protein_coding	1.00	chr15	87935208	9	FAT1-NTRK3	canonical	False	0.9	Failed to reconstruct fusion transcript
+ABCC12	protein_coding	1.00	chr5	56919603	MIER3	protein_coding	1.00	chr16	48088791	9	ABCC12-MIER3	canonical	True	1.0	
+CBLB	protein_coding	1.00	chr5	94703690	MCTP1	protein_coding	1.00	chr3	105702092	9	CBLB-MCTP1	canonical	True	1.0	
+PDGFRB	protein_coding	1.00	chr5	150158260	WDR48	protein_coding	1.00	chr3	39052016	9	PDGFRB-WDR48	canonical	True	1.0	
+GNA12	protein_coding	1.00	chr7	2728105	URI1	protein_coding	1.00	chr19	29987968	9	GNA12-URI1	canonical	False	0.9	Failed to reconstruct fusion transcript
+ST7	protein_coding	1.00	chr7	117129791	TMCO3	protein_coding	1.00	chr13	113495501	9	ST7-TMCO3	canonical	True	1.0	
+MROH1	protein_coding	1.00	chr8	144160971	NUDCD1	protein_coding	1.00	chr8	109241014	9	MROH1-NUDCD1	canonical	True	1.0	
+PTPN2	protein_coding	1.00	chr9	8733945	PTPRD	protein_coding	1.00	chr18	12785478	9	PTPN2-PTPRD	canonical	True	1.0	
+DAB2IP	protein_coding	1.00	chr9	121766730	HTN3	protein_coding	1.00	chr4	70030728	9	DAB2IP-HTN3	canonical	True	1.0	
+AHCY	protein_coding	1.00	chr10	11460512	USP6NL	protein_coding	1.00	chr20	34286681	9	AHCY-USP6NL	canonical	False	0.9	Failed to reconstruct fusion transcript
+MED25	protein_coding	1.00	chr19	49835176	ST8SIA6	protein_coding	1.00	chr10	17327015	9	MED25-ST8SIA6	canonical	True	1.0	
+AGBL4	protein_coding	1.00	chr10	69158211	VPS26A	protein_coding	1.00	chr1	48539643	9	AGBL4-VPS26A	canonical	True	1.0	
+CWF19L2	protein_coding	1.00	chr11	77322019	PAK1	protein_coding	1.00	chr11	107428799	9	CWF19L2-PAK1	canonical	True	1.0	
+DLG2	protein_coding	1.00	chr22	50274981	PLXNB2	protein_coding	1.00	chr11	83468849	9	DLG2-PLXNB2	canonical	False	0.9	Failed to reconstruct fusion transcript
+ANO6	protein_coding	1.00	chr12	45390497	PEBP4	protein_coding	1.00	chr8	22941270	9	ANO6-PEBP4	canonical	True	1.0	
+MRRF	protein_coding	1.00	chr12	52043797	NR4A1	protein_coding	1.00	chr9	122265597	9	MRRF-NR4A1	canonical	True	1.0	
+LRIG3	protein_coding	1.00	chr12	58872155	SLC16A7	protein_coding	1.00	chr12	59774655	9	LRIG3-SLC16A7	canonical	True	1.0	
+EEA1	protein_coding	1.00	chr12	92929294	HMGA1	protein_coding	1.00	chr6	34236905	9	EEA1-HMGA1	canonical	True	1.0	
+CCDC57	protein_coding	1.00	chr13	21372572	ZDHHC20	protein_coding	1.00	chr17	82201623	9	CCDC57-ZDHHC20	canonical	True	1.0	
+KLF12	protein_coding	1.00	chr13	73693869	MED4	protein_coding	1.00	chr13	48086281	9	KLF12-MED4	canonical	True	1.0	
+COL1A1	protein_coding	1.00	chr14	31291788	HEATR5A	protein_coding	1.00	chr17	50190437	9	COL1A1-HEATR5A	canonical	True	1.0	
+IKZF1	protein_coding	1.00	chr15	34345854	NUTM1	protein_coding	1.00	chr7	50304898	9	IKZF1-NUTM1	canonical	True	1.0	
+EMC7	protein_coding	1.00	chr15	42738735	TTBK2	protein_coding	1.00	chr15	34101603	9	EMC7-TTBK2	canonical	True	1.0	
+ATP8B4	protein_coding	1.00	chr15	50113339	NAA20	protein_coding	1.00	chr20	20017361	9	ATP8B4-NAA20	canonical	True	1.0	
+NLRC3	protein_coding	1.00	chr16	30969693	SETD1A	protein_coding	1.00	chr16	3562863	9	NLRC3-SETD1A	canonical	False	0.9	Failed to reconstruct fusion transcript
+ARL6IP1	protein_coding	1.00	chr16	18801549	KIZ	protein_coding	1.00	chr20	21166166	9	ARL6IP1-KIZ	canonical	True	1.0	
+CMTM3	protein_coding	1.00	chr16	66613081	PLA2G15	protein_coding	1.00	chr16	68259193	9	CMTM3-PLA2G15	canonical	True	1.0	
+CRK	protein_coding	1.00	chr17	2430717	METTL16	protein_coding	1.00	chr17	1421675	9	CRK-METTL16	canonical	False	0.9	Failed to reconstruct fusion transcript
+LYRM9	protein_coding	1.00	chr17	40354505	RARA	protein_coding	1.00	chr17	27890206	9	LYRM9-RARA	canonical	True	1.0	
+ITGB3	protein_coding	1.00	chr17	47289775	MYL4	protein_coding	1.00	chr17	47220888	9	ITGB3-MYL4	canonical	False	0.9	Failed to reconstruct fusion transcript
+CACNG5	protein_coding	1.00	chr17	66645384	PRKCA	protein_coding	1.00	chr17	66877271	9	CACNG5-PRKCA	canonical	True	1.0	
+CA4	protein_coding	1.00	chr17	68267026	SLC16A6	protein_coding	1.00	chr17	60157967	9	CA4-SLC16A6	canonical	True	1.0	
+CYTH1	protein_coding	1.00	chr17	78674058	PRPSAP1	protein_coding	1.00	chr17	76353533	9	CYTH1-PRPSAP1	canonical	True	1.0	
+TMEM241	protein_coding	1.00	chr18	24064141	TTC39C	protein_coding	1.00	chr18	23296025	9	TMEM241-TTC39C	canonical	True	1.0	
+GNAS	protein_coding	1.00	chr20	58905381	TYMS	protein_coding	1.00	chr18	657924	9	GNAS-TYMS	canonical	True	1.0	
+GNB1L	protein_coding	1.00	chr22	20584424	MED15	protein_coding	1.00	chr22	19812282	9	GNB1L-MED15	canonical	True	1.0	
+EMID1	protein_coding	1.00	chr22	30016698	MTMR3	protein_coding	1.00	chr22	29258816	9	EMID1-MTMR3	canonical	True	1.0	
+MACF1	protein_coding	1.00	chr1	39439501	SHISA6	protein_coding	1.00	chr17	11557754	8	MACF1-SHISA6	canonical	True	1.0	
+FLAD1	protein_coding	1.00	chr1	154988103	LMNA	protein_coding	1.00	chr1	156114713	8	FLAD1-LMNA	canonical	True	1.0	
+CACNA1S	protein_coding	1.00	chr1	201112424	RO60	protein_coding	1.00	chr1	193069109	8	CACNA1S-RO60	canonical	True	1.0	
+KCNIP3	protein_coding	1.00	chr2	96354387	NCAPH	protein_coding	1.00	chr2	95381691	8	KCNIP3-NCAPH	canonical	True	1.0	
+TMEM87B	protein_coding	1.00	chr2	112066936	WARS2	protein_coding	1.00	chr1	119031444	8	TMEM87B-WARS2	canonical	True	1.0	
+FBXO36	protein_coding	1.00	chrX	18892298	PHKA2	protein_coding	1.00	chr2	230010693	8	FBXO36-PHKA2	canonical	True	1.0	
+ANO10	protein_coding	1.00	chr3	38649687	SCN5A	protein_coding	1.00	chr3	43366355	8	ANO10-SCN5A	canonical	True	1.0	
+MED12L	protein_coding	1.00	chr3	151156160	ROBO1	protein_coding	1.00	chr3	78617634	8	MED12L-ROBO1	canonical	True	1.0	
+PODXL2	protein_coding	1.00	chr3	126607046	TXNRD3	protein_coding	1.00	chr3	127660598	8	PODXL2-TXNRD3	canonical	True	1.0	
+NUP54	protein_coding	1.00	chr4	76756937	SHROOM3	protein_coding	1.00	chr4	76112385	8	NUP54-SHROOM3	canonical	True	1.0	
+ITPR2	protein_coding	1.00	chr12	26335352	RAD17	protein_coding	1.00	chr5	69376247	8	ITPR2-RAD17	canonical	False	0.8	Failed to reconstruct fusion transcript
+C6orf89	protein_coding	1.00	chr6	36899425	CDKAL1	protein_coding	1.00	chr6	20546344	8	C6orf89-CDKAL1	canonical	True	1.0	
+RELA	protein_coding	1.00	chr6	43176666	SRF	protein_coding	1.00	chr11	65655854	8	RELA-SRF	canonical	True	1.0	
+EPB41L2	protein_coding	1.00	chr6	130839387	STAT3	protein_coding	1.00	chr17	42319282	8	EPB41L2-STAT3	canonical	False	0.8	Failed to reconstruct fusion transcript
+EYA4	protein_coding	1.00	chr6	133468731	PKIB	protein_coding	1.00	chr6	122725126	8	EYA4-PKIB	canonical	True	1.0	
+COA5	protein_coding	1.00	chr6	151880771	ESR1	protein_coding	1.00	chr2	98608306	8	COA5-ESR1	canonical	True	1.0	
+BAIAP2L1	protein_coding	1.00	chr7	92112154	CYP51A1	protein_coding	1.00	chr7	98400802	8	BAIAP2L1-CYP51A1	canonical	True	1.0	
+PTPRZ1	protein_coding	1.00	chr7	122011308	UBE2H	protein_coding	1.00	chr7	129952503	8	PTPRZ1-UBE2H	canonical	True	1.0	
+CEL	protein_coding	1.00	chr9	133067200	CPA1	protein_coding	1.00	chr7	130383391	8	CEL-CPA1	canonical	True	1.0	
+GALNT11	protein_coding	1.00	chr7	151877114	PRKAG2	protein_coding	1.00	chr7	152094189	8	GALNT11-PRKAG2	canonical	True	1.0	
+DEPTOR	protein_coding	1.00	chr8	119928401	LRRFIP2	protein_coding	1.00	chr3	37053809	8	DEPTOR-LRRFIP2	canonical	True	1.0	
+DNAJC1	protein_coding	1.00	chr9	106939107	ZNF462	protein_coding	1.00	chr10	21759170	8	DNAJC1-ZNF462	canonical	True	1.0	
+DENND1A	protein_coding	1.00	chr9	123379657	PBX3	protein_coding	1.00	chr9	125965831	8	DENND1A-PBX3	canonical	True	1.0	
+GLRX3	protein_coding	1.00	chr10	76557207	LRMDA	protein_coding	1.00	chr10	130137066	8	GLRX3-LRMDA	canonical	False	0.8	Failed to reconstruct fusion transcript
+COMMD9	protein_coding	1.00	chr11	36272292	CYP19A1	protein_coding	1.00	chr15	51242814	8	COMMD9-CYP19A1	canonical	True	1.0	
+KCNK4	protein_coding	1.00	chr11	64292942	SYT7	protein_coding	1.00	chr11	61527916	8	KCNK4-SYT7	canonical	True	1.0	
+KDM2A	protein_coding	1.00	chr11	67180077	SSH3	protein_coding	1.00	chr11	67304591	8	KDM2A-SSH3	canonical	False	0.8	Failed to reconstruct fusion transcript
+FAM168A	protein_coding	1.00	chr11	73400809	RAB6A	protein_coding	1.00	chr11	73680548	8	FAM168A-RAB6A	canonical	False	0.8	Failed to reconstruct fusion transcript
+FCHSD2	protein_coding	1.00	chr11	76349955	THAP12	protein_coding	1.00	chr11	72842828	8	FCHSD2-THAP12	canonical	True	1.0	
+AGR3	protein_coding	1.00	chr12	26335352	ITPR2	protein_coding	1.00	chr7	16863869	8	AGR3-ITPR2	canonical	False	0.8	Failed to reconstruct fusion transcript
+DNM1L	protein_coding	1.00	chr12	32790755	PKP2	protein_coding	1.00	chr12	32743355	8	DNM1L-PKP2	canonical	True	1.0	
+DAZAP2	protein_coding	1.00	chr12	51240869	RASSF3	protein_coding	1.00	chr12	64610568	8	DAZAP2-RASSF3	canonical	True	1.0	
+ATF1	protein_coding	1.00	chr12	66679075	GRIP1	protein_coding	1.00	chr12	50814010	8	ATF1-GRIP1	canonical	True	1.0	
+FAM234B	protein_coding	1.00	chr12	71441898	TSPAN8	protein_coding	1.00	chr12	13044381	8	FAM234B-TSPAN8	canonical	True	1.0	
+RSRC2	protein_coding	1.00	chr12	122503454	VPS37B	protein_coding	1.00	chr12	122895952	8	RSRC2-VPS37B	canonical	True	1.0	
+NPAS3	protein_coding	1.00	chr14	33560117	WASHC1	protein_coding	1.00	chr9	15739	8	NPAS3-WASHC1	canonical	False	0.8	Failed to reconstruct fusion transcript
+GRN	protein_coding	1.00	chr17	44345609	STXBP4	protein_coding	1.00	chr17	54999631	8	GRN-STXBP4	canonical	True	1.0	
+GCGR	protein_coding	1.00	chr17	81810821	LRRC45	protein_coding	1.00	chr17	82023450	8	GCGR-LRRC45	canonical	True	1.0	
+HNRNPM	protein_coding	1.00	chr19	8474245	SLC25A23	protein_coding	1.00	chr19	6454109	8	HNRNPM-SLC25A23	canonical	True	1.0	
+HNRNPM	protein_coding	1.00	chr19	7526759	MCOLN1	protein_coding	1.00	chr19	8445052	8	HNRNPM-MCOLN1	canonical	True	1.0	
+ZNF587B	protein_coding	1.00	chr19	57670244	ZSCAN4	protein_coding	1.00	chr19	57830445	8	ZNF587B-ZSCAN4	canonical	True	1.0	
+CEP250	protein_coding	1.00	chr20	35459981	LUC7L3	protein_coding	1.00	chr17	50719880	8	CEP250-LUC7L3	canonical	True	1.0	
+ARFGEF2	protein_coding	1.00	chr20	48941862	GSTP1	protein_coding	1.00	chr11	67584362	8	ARFGEF2-GSTP1	canonical	True	1.0	
+CDH22	protein_coding	1.00	chr20	61974798	TAF4	protein_coding	1.00	chr20	46251040	8	CDH22-TAF4	canonical	True	1.0	
+EWSR1	protein_coding	1.00	chr22	29272378	RNF215	protein_coding	1.00	chr22	30370541	8	EWSR1-RNF215	canonical	True	1.0	
+ATP5MC3	protein_coding	1.00	chrX	154348529	FLNA	protein_coding	1.00	chr2	175181439	8	ATP5MC3-FLNA	canonical	True	1.0	
+FRS2	protein_coding	1.00	chr1	2392562	RER1	protein_coding	1.00	chr12	69471523	7	FRS2-RER1	canonical	False	0.7	Failed to reconstruct fusion transcript
+PTPRU	protein_coding	1.00	chr1	29305431	SBSPON	protein_coding	1.00	chr8	73092854	7	PTPRU-SBSPON	canonical	True	1.0	
+C1orf50	protein_coding	1.00	chr1	42774742	EZR	protein_coding	1.00	chr6	158765880	7	C1orf50-EZR	canonical	True	1.0	
+ATP1A1	protein_coding	0.89	chr2	215436068	FN1	protein_coding	1.00	chr1	116389207	7	ATP1A1-FN1	canonical	False	0.7	Failed to reconstruct fusion transcript
+CKS1B	protein_coding	1.00	chr1	154977987	ZBTB7B	protein_coding	1.00	chr1	155002719	7	CKS1B-ZBTB7B	canonical	True	1.0	
+ESRRG	protein_coding	1.00	chr1	216723473	RNF121	protein_coding	1.00	chr11	71929045	7	ESRRG-RNF121	canonical	True	1.0	
+NCK2	protein_coding	1.00	chr2	73071712	SFXN5	protein_coding	1.00	chr2	105744832	7	NCK2-SFXN5	canonical	True	1.0	
+SH3BP4	protein_coding	1.00	chr2	241034566	SNED1	protein_coding	1.00	chr2	235034867	7	SH3BP4-SNED1	canonical	True	1.0	
+HPS3	protein_coding	1.00	chr3	149140003	SFMBT1	protein_coding	1.00	chr3	52904885	7	HPS3-SFMBT1	canonical	True	1.0	
+HACD2	protein_coding	1.00	chr3	123884332	MYLK	protein_coding	1.00	chr3	123491554	7	HACD2-MYLK	canonical	True	1.0	
+ANAPC4	protein_coding	1.00	chr4	26383719	RBPJ	protein_coding	1.00	chr4	25377228	7	ANAPC4-RBPJ	canonical	False	0.7	Failed to reconstruct fusion transcript
+N4BP2	protein_coding	1.00	chr4	40080371	NCAPG2	protein_coding	1.00	chr7	158628224	7	N4BP2-NCAPG2	canonical	True	1.0	
+HAND2	protein_coding	1.00	chr4	42001616	SLC30A9	protein_coding	1.00	chr4	173526092	7	HAND2-SLC30A9	canonical	True	1.0	
+CLCN3	protein_coding	1.00	chr4	169687657	CUX1	protein_coding	1.00	chr7	101816885	7	CLCN3-CUX1	canonical	True	1.0	
+RAI14	protein_coding	1.00	chr5	34757469	WDR70	protein_coding	1.00	chr5	37396372	7	RAI14-WDR70	canonical	True	1.0	
+DMXL1	protein_coding	1.00	chr5	119097979	TNFAIP8	protein_coding	1.00	chr5	119392816	7	DMXL1-TNFAIP8	canonical	True	1.0	
+AFF4	protein_coding	1.00	chr5	132875395	SNTG2	protein_coding	1.00	chr2	1139045	7	AFF4-SNTG2	canonical	False	0.7	Failed to reconstruct fusion transcript
+CLIP1	protein_coding	1.00	chr12	122271469	FKBP5	protein_coding	1.00	chr6	35592563	7	CLIP1-FKBP5	canonical	False	0.7	Failed to reconstruct fusion transcript
+TAF8	protein_coding	1.00	chr6	41789896	USP49	protein_coding	1.00	chr6	42077534	7	TAF8-USP49	canonical	True	1.0	
+RSPH9	protein_coding	1.00	chr6	43645062	VEGFA	protein_coding	1.00	chr6	43777467	7	RSPH9-VEGFA	canonical	True	1.0	
+GINM1	protein_coding	1.00	chr6	149572506	SCAF8	protein_coding	1.00	chr6	154733696	7	GINM1-SCAF8	canonical	True	1.0	
+FAM120B	protein_coding	1.00	chr22	31531055	SFI1	protein_coding	1.00	chr6	170317575	7	FAM120B-SFI1	canonical	True	1.0	
+ITPKB	protein_coding	1.00	chr7	139045919	ZC3HAV1	protein_coding	1.00	chr1	226649594	7	ITPKB-ZC3HAV1	canonical	False	0.7	Failed to reconstruct fusion transcript
+SH2D4A	protein_coding	1.00	chr15	61852389	VPS13C	protein_coding	1.00	chr8	19322573	7	SH2D4A-VPS13C	canonical	False	0.7	Failed to reconstruct fusion transcript
+CREM	protein_coding	1.00	chr10	35179132	EWSR1	protein_coding	1.00	chr22	29269799	7	CREM-EWSR1	canonical	False	0.8999999999999999	Failed to reconstruct fusion transcript
+CTTN	protein_coding	1.00	chr11	66848552	PC	protein_coding	1.00	chr11	70435027	7	CTTN-PC	canonical	True	1.0	
+NUMA1	protein_coding	1.00	chr11	72002866	YAP1	protein_coding	1.00	chr11	102229702	7	NUMA1-YAP1	canonical	True	1.0	
+ERC1	protein_coding	1.00	chr12	1182062	METTL4	protein_coding	1.00	chr18	2544653	7	ERC1-METTL4	canonical	True	1.0	
+CCT2	protein_coding	1.00	chr12	69586268	DCBLD1	protein_coding	1.00	chr6	117483434	7	CCT2-DCBLD1	canonical	False	0.7	Failed to reconstruct fusion transcript
+GLDN	protein_coding	1.00	chr15	51383634	IGDCC3	protein_coding	1.00	chr15	65327127	7	GLDN-IGDCC3	canonical	False	0.7	Failed to reconstruct fusion transcript
+NTRK3	protein_coding	1.00	chr15	87859751	SCAPER	protein_coding	1.00	chr15	76774855	7	NTRK3-SCAPER	canonical	True	1.0	
+KCTD5	protein_coding	1.00	chr16	2053340	TSC2	protein_coding	1.00	chr16	2682523	7	KCTD5-TSC2	canonical	True	1.0	
+KIF22	protein_coding	1.00	chr16	23837373	PRKCB	protein_coding	1.00	chr16	29798374	7	KIF22-PRKCB	canonical	True	1.0	
+PRMT7	protein_coding	1.00	chr16	68315556	ZFP90	protein_coding	1.00	chr16	68539341	7	PRMT7-ZFP90	canonical	True	1.0	
+GLOD4	protein_coding	1.00	chr17	759329	GPS2	protein_coding	1.00	chr17	7311346	7	GLOD4-GPS2	canonical	True	1.0	
+PIK3R5	protein_coding	1.00	chr17	37514808	SYNRG	protein_coding	1.00	chr17	8888009	7	PIK3R5-SYNRG	canonical	False	0.7	Failed to reconstruct fusion transcript
+PIP4K2B	protein_coding	0.14	chr17	38765694	RPL23	protein_coding	1.00	chr17	38850560	7	PIP4K2B-RPL23	canonical	True	0.9999999999999998	
+CWC25	protein_coding	1.00	chr17	38765691	PIP4K2B	protein_coding	1.00	chr17	38814860	7	CWC25-PIP4K2B	canonical	True	1.0	
+BCAS3	protein_coding	1.00	chr17	60647887	PPM1D	protein_coding	1.00	chr17	60989971	7	BCAS3-PPM1D	canonical	True	1.0	
+NFATC1	protein_coding	1.00	chr18	79410401	RELCH	protein_coding	0.70	chr18	62187269	7	NFATC1-RELCH	canonical	True	1.0	
+ATG4D	protein_coding	1.00	chr19	10802360	DNM2	protein_coding	1.00	chr19	10552883	7	ATG4D-DNM2	canonical	True	1.0	
+DPF1	protein_coding	1.00	chr19	38224222	SPINT2	protein_coding	1.00	chr19	38264573	7	DPF1-SPINT2	canonical	True	1.0	
+RBP7	protein_coding	1.00	chr1	9602272	TMEM201	protein_coding	1.00	chr1	10015781	6	RBP7-TMEM201	canonical	True	1.0	
+KAZN	protein_coding	1.00	chr1	14960684	PTPRU	protein_coding	1.00	chr1	29275447	6	KAZN-PTPRU	canonical	True	1.0	
+LRSAM1	protein_coding	1.00	chr1	117953590	SPAG17	protein_coding	1.00	chr9	127454695	6	LRSAM1-SPAG17	canonical	True	1.0	
+REG4	protein_coding	1.00	chr1	119031216	WARS2	protein_coding	1.00	chr1	119808703	6	REG4-WARS2	canonical	True	1.0	
+CALD1	protein_coding	1.00	chr1	151518504	CGN	protein_coding	1.00	chr7	134932984	6	CALD1-CGN	canonical	True	1.0	
+ATP1A2	protein_coding	1.00	chr1	160130596	CLU	protein_coding	1.00	chr8	27599780	6	ATP1A2-CLU	canonical	True	1.0	
+NVL	protein_coding	1.00	chr1	224227345	ZPBP2	protein_coding	1.00	chr17	39872671	6	NVL-ZPBP2	canonical	False	0.6	Failed to reconstruct fusion transcript
+DYNLL1	protein_coding	1.00	chr2	120951243	GLI2	protein_coding	1.00	chr12	120470237	6	DYNLL1-GLI2	canonical	False	0.6	Failed to reconstruct fusion transcript
+NCKAP5	protein_coding	1.00	chr2	132671788	NMI	protein_coding	1.00	chr2	151288891	6	NCKAP5-NMI	canonical	True	1.0	
+MLPH	protein_coding	1.00	chr2	237527514	RAMP1	protein_coding	1.00	chr2	237911525	6	MLPH-RAMP1	canonical	True	1.0	
+BOK	protein_coding	1.00	chr2	241562349	THAP4	protein_coding	1.00	chr2	241584494	6	BOK-THAP4	canonical	True	1.0	
+NUMA1	protein_coding	1.00	chr11	72002867	SFMBT1	protein_coding	1.00	chr3	52910190	6	NUMA1-SFMBT1	canonical	False	0.6	Failed to reconstruct fusion transcript
+MXD4	protein_coding	1.00	chr15	34345857	NUTM1	protein_coding	1.00	chr4	2247556	6	MXD4-NUTM1	canonical	True	1.0	
+ART3	protein_coding	1.00	chr4	76756938	SHROOM3	protein_coding	1.00	chr4	76097642	6	ART3-SHROOM3	canonical	True	1.0	
+ADGRV1	protein_coding	1.00	chr5	90779096	CLPTM1L	protein_coding	1.00	chr5	1344675	6	ADGRV1-CLPTM1L	canonical	True	1.0	
+ANKHD1	protein_coding	1.00	chr5	140528298	PAIP2	protein_coding	1.00	chr5	139368759	6	ANKHD1-PAIP2	canonical	True	1.0	
+CSNK1A1	protein_coding	1.00	chr5	149492982	SCGB3A2	protein_coding	1.00	chr5	147881446	6	CSNK1A1-SCGB3A2	canonical	True	1.0	
+CDKAL1	protein_coding	1.00	chr6	31507023	MICB	protein_coding	1.00	chr6	20546344	6	CDKAL1-MICB	canonical	True	0.9000000000000001	
+ATP6V0C	protein_coding	1.00	chr16	2514099	CDKN1A	protein_coding	1.00	chr6	36684094	6	ATP6V0C-CDKN1A	canonical	True	1.0	
+GTF2H3	protein_coding	1.00	chr6	41747397	PGC	protein_coding	1.00	chr12	123633829	6	GTF2H3-PGC	canonical	True	1.0	
+NDUFS2	protein_coding	1.00	chr6	42659856	UBR2	protein_coding	1.00	chr1	161202309	6	NDUFS2-UBR2	canonical	True	1.0	
+AMD1	protein_coding	1.00	chr6	110609978	CDK19	protein_coding	1.00	chr6	110893114	6	AMD1-CDK19	canonical	True	1.0	
+AGK	protein_coding	1.00	chr7	152134924	KMT2C	protein_coding	1.00	chr7	141652783	6	AGK-KMT2C	canonical	True	1.0	
+BRAF	protein_coding	1.00	chr8	17986086	PCM1	protein_coding	1.00	chr7	140754187	6	BRAF-PCM1	canonical	True	1.0	
+PLPP5	protein_coding	1.00	chr8	38263130	SARAF	protein_coding	1.00	chr8	30070040	6	PLPP5-SARAF	canonical	True	1.0	
+AZIN1	protein_coding	1.00	chr15	53515166	WDR72	protein_coding	1.00	chr8	102832473	6	AZIN1-WDR72	canonical	False	0.6	Failed to reconstruct fusion transcript
+GLIS3	protein_coding	1.00	chr9	3824127	PUM3	protein_coding	1.00	chr9	2809654	6	GLIS3-PUM3	canonical	False	0.6	Failed to reconstruct fusion transcript
+GLIPR2	protein_coding	1.00	chr9	36147785	NUDT2	protein_coding	1.00	chr9	34338763	6	GLIPR2-NUDT2	canonical	True	1.0	
+CWF19L1	protein_coding	0.90	chr10	98457077	HPSE2	protein_coding	1.00	chr10	100238057	6	CWF19L1-HPSE2	canonical	True	1.0	
+FANK1	protein_coding	1.00	chr10	125980159	WBP4	protein_coding	1.00	chr13	41062048	6	FANK1-WBP4	canonical	False	0.6	Failed to reconstruct fusion transcript
+BICD1	protein_coding	1.00	chr12	28198941	CCDC91	protein_coding	1.00	chr12	32327456	6	BICD1-CCDC91	canonical	True	1.0	
+FAM227B	protein_coding	1.00	chr15	49483151	FGF7	protein_coding	1.00	chr15	49326970	6	FAM227B-FGF7	canonical	True	1.0	
+HERC1	protein_coding	1.00	chr15	63833946	USP3	protein_coding	1.00	chr15	63504593	6	HERC1-USP3	canonical	True	1.0	
+CMTM4	protein_coding	1.00	chr16	66614750	PLA2G15	protein_coding	1.00	chr16	68258516	6	CMTM4-PLA2G15	canonical	False	0.6	Failed to reconstruct fusion transcript
+CFDP1	protein_coding	1.00	chr16	68907577	TANGO6	protein_coding	1.00	chr16	75395091	6	CFDP1-TANGO6	canonical	True	1.0	
+ADAT1	protein_coding	1.00	chr16	75600003	KARS1	protein_coding	1.00	chr16	75631996	6	ADAT1-KARS1	canonical	False	0.6	Failed to reconstruct fusion transcript
+CDH13	protein_coding	1.00	chr16	83125383	GSE1	protein_coding	1.00	chr16	85656032	6	CDH13-GSE1	canonical	False	0.6	Failed to reconstruct fusion transcript
+ALKBH5	protein_coding	1.00	chr17	18328056	SMCR8	protein_coding	1.00	chr17	18208216	6	ALKBH5-SMCR8	canonical	True	1.0	
+CSF3	protein_coding	1.00	chr17	40015688	KRT40	protein_coding	1.00	chr17	40978802	6	CSF3-KRT40	canonical	True	0.9000000000000001	
+COL1A1	protein_coding	1.00	chr17	50184101	HSP90AB1	protein_coding	1.00	chr6	44251002	6	COL1A1-HSP90AB1	canonical	True	1.0	
+MSI2	protein_coding	1.00	chr17	57258270	TIMP2	protein_coding	1.00	chr17	78852978	6	MSI2-TIMP2	canonical	True	1.0	
+TCF3	protein_coding	1.00	chr22	41394097	TEF	protein_coding	1.00	chr19	1609293	6	TCF3-TEF	canonical	True	1.0	
+ARPC4-TTLL3	protein_coding	1.00	chr19	47064188	ZC3H4	protein_coding	1.00	chr3	9834679	6	ARPC4-TTLL3-ZC3H4	canonical	True	1.0	
+CCDC157	protein_coding	1.00	chr22	29272378	EWSR1	protein_coding	1.00	chr22	30358658	6	CCDC157-EWSR1	canonical	False	0.8	Failed to reconstruct fusion transcript
+CCNL2	protein_coding	1.00	chr1	1311600	INTS11	protein_coding	1.00	chr1	1399016	5	CCNL2-INTS11	canonical	True	1.0	
+MACF1	protein_coding	1.00	chr1	39435761	PATJ	protein_coding	1.00	chr1	61763011	5	MACF1-PATJ	canonical	True	1.0	
+PRCC	protein_coding	1.00	chr1	156794808	TFE3	protein_coding	1.00	chrX	49038273	5	PRCC-TFE3	canonical	True	1.0	
+PRRC2C	protein_coding	1.00	chr1	171514535	USP15	protein_coding	1.00	chr12	62262521	5	PRRC2C-USP15	canonical	False	0.5	Failed to reconstruct fusion transcript
+ASTN1	protein_coding	1.00	chr1	176740194	PAPPA2	protein_coding	1.00	chr1	177032455	5	ASTN1-PAPPA2	canonical	True	1.0	
+ADSS2	protein_coding	1.00	chr17	72645949	SLC39A11	protein_coding	1.00	chr1	244412831	5	ADSS2-SLC39A11	canonical	False	0.5	Failed to reconstruct fusion transcript
+MARCHF7	protein_coding	1.00	chr2	159768625	NBPF3	protein_coding	1.00	chr1	21446776	5	MARCHF7-NBPF3	canonical	False	0.5	Failed to reconstruct fusion transcript
+ABCA2	protein_coding	1.00	chr9	137028236	VILL	protein_coding	1.00	chr3	37990774	5	ABCA2-VILL	canonical	True	1.0	
+EPHA6	protein_coding	1.00	chr3	97226263	ZBTB20	protein_coding	1.00	chr3	114350269	5	EPHA6-ZBTB20	canonical	True	1.0	
+GPBP1	protein_coding	1.00	chr5	57231098	MTREX	protein_coding	1.00	chr5	55340010	5	GPBP1-MTREX	canonical	True	1.0	
+SH3TC2	protein_coding	1.00	chr5	83052846	TMEM167A	protein_coding	1.00	chr5	149062239	5	SH3TC2-TMEM167A	canonical	True	1.0	
+NUP153	protein_coding	1.00	chr6	17615036	RNF2	protein_coding	1.00	chr1	185090068	5	NUP153-RNF2	canonical	False	0.5	Failed to reconstruct fusion transcript
+CBX5	protein_coding	1.00	chr7	149003061	PDIA4	protein_coding	1.00	chr12	54246749	5	CBX5-PDIA4	canonical	False	0.5	Failed to reconstruct fusion transcript
+GNA14	protein_coding	1.00	chr12	83030879	TMTC2	protein_coding	1.00	chr9	77647669	5	GNA14-TMTC2	canonical	True	1.0	
+CHST9	protein_coding	1.00	chr9	136494433	NOTCH1	protein_coding	1.00	chr18	27024586	5	CHST9-NOTCH1	canonical	False	0.5	Failed to reconstruct fusion transcript
+NUDT5	protein_coding	1.00	chr10	11920021	UPF2	protein_coding	1.00	chr10	12171824	5	NUDT5-UPF2	canonical	False	0.5	Failed to reconstruct fusion transcript
+ADK	protein_coding	1.00	chr10	76557207	LRMDA	protein_coding	1.00	chr10	74525256	5	ADK-LRMDA	canonical	True	1.0	
+LDLRAD3	protein_coding	1.00	chr11	35735424	TRIM44	protein_coding	1.00	chr11	36036102	5	LDLRAD3-TRIM44	canonical	True	1.0	
+BICD1	protein_coding	1.00	chr12	32334667	ETFBKMT	protein_coding	1.00	chr12	31661841	5	BICD1-ETFBKMT	canonical	True	1.0	
+ANAPC7	protein_coding	1.00	chr12	39755040	SLC2A13	protein_coding	1.00	chr12	110377795	5	ANAPC7-SLC2A13	canonical	True	1.0	
+COL2A1	protein_coding	1.00	chr12	48004476	SLC48A1	protein_coding	1.00	chr12	47782721	5	COL2A1-SLC48A1	canonical	True	1.0	
+APAF1	protein_coding	1.00	chr12	98648626	ARPC3	protein_coding	1.00	chr12	110435506	5	APAF1-ARPC3	canonical	False	0.5	Failed to reconstruct fusion transcript
+DDX27	protein_coding	1.00	chr20	49222957	HSPH1	protein_coding	1.00	chr13	31136626	5	DDX27-HSPH1	canonical	True	1.0	
+CDC16	protein_coding	1.00	chr13	114236798	UPF3A	protein_coding	1.00	chr13	114281996	5	CDC16-UPF3A	canonical	True	1.0	
+ARID4A	protein_coding	1.00	chr14	58311386	ARMH4	protein_coding	1.00	chr14	58001620	5	ARID4A-ARMH4	canonical	False	0.5	Failed to reconstruct fusion transcript
+ARL6IP1	protein_coding	1.00	chr16	18801549	RPS15A	protein_coding	1.00	chr16	18782950	5	ARL6IP1-RPS15A	canonical	True	0.8	
+DPEP1	protein_coding	1.00	chr16	89628870	SPATA33	protein_coding	1.00	chr16	89658221	5	DPEP1-SPATA33	canonical	True	0.8999999999999999	
+ABR	protein_coding	1.00	chr17	7723628	DNAH2	protein_coding	1.00	chr17	1003903	5	ABR-DNAH2	canonical	True	1.0	
+NDEL1	protein_coding	1.00	chr17	6073933	WSCD1	protein_coding	1.00	chr17	8450779	5	NDEL1-WSCD1	canonical	True	1.0	
+ACACA	protein_coding	1.00	chr17	37359116	EFCAB5	protein_coding	1.00	chr17	30053255	5	ACACA-EFCAB5	canonical	True	1.0	
+MED13	protein_coding	1.00	chr17	61942605	TLDC2	protein_coding	1.00	chr20	36879292	5	MED13-TLDC2	canonical	True	1.0	
+ADNP	protein_coding	1.00	chr20	50890343	GHRH	protein_coding	1.00	chr20	37254448	5	ADNP-GHRH	canonical	False	0.5	Failed to reconstruct fusion transcript
+SHISAL1	protein_coding	0.83	chr22	44243666	TTLL12	protein_coding	1.00	chr22	43174157	5	SHISAL1-TTLL12	canonical	True	1.0	
+CTSS	protein_coding	1.00	chr1	150646230	GOLPH3L	protein_coding	1.00	chr1	150755457	4	CTSS-GOLPH3L	canonical	False	0.4	Failed to reconstruct fusion transcript
+LRP1B	protein_coding	1.00	chr2	141254642	RAB3GAP1	protein_coding	1.00	chr2	135052298	4	LRP1B-RAB3GAP1	canonical	True	0.8	
+NEMP2	protein_coding	1.00	chr2	177230377	NFE2L2	protein_coding	1.00	chr2	190518952	4	NEMP2-NFE2L2	canonical	True	1.0	
+DDX27	protein_coding	1.00	chr2	241227293	HDLBP	protein_coding	1.00	chr20	49223877	4	DDX27-HDLBP	canonical	False	0.4	Failed to reconstruct fusion transcript
+CHMP2B	protein_coding	1.00	chr3	87245715	RPRD1A	protein_coding	1.00	chr18	35990538	4	CHMP2B-RPRD1A	canonical	True	1.0	
+KCNAB1	protein_coding	1.00	chr3	138654022	PIK3CB	protein_coding	1.00	chr3	156536654	4	KCNAB1-PIK3CB	canonical	True	1.0	
+MAST4	protein_coding	1.00	chr5	66899950	NLN	protein_coding	1.00	chr5	65758565	4	MAST4-NLN	canonical	True	1.0	
+LYRM4	protein_coding	1.00	chr6	7226653	RREB1	protein_coding	1.00	chr6	5260649	4	LYRM4-RREB1	canonical	True	1.0	
+ITPR3	protein_coding	1.00	chr6	33425796	SYNGAP1	protein_coding	1.00	chr6	33620611	4	ITPR3-SYNGAP1	canonical	True	1.0	
+BRI3	protein_coding	1.00	chr7	92112153	CYP51A1	protein_coding	1.00	chr7	98308561	4	BRI3-CYP51A1	canonical	True	0.7	
+FAM169A	protein_coding	1.00	chr7	98890334	TRRAP	protein_coding	1.00	chr5	74798960	4	FAM169A-TRRAP	canonical	True	1.0	
+DNAJA1	protein_coding	1.00	chr9	33354895	NFX1	protein_coding	1.00	chr9	33038681	4	DNAJA1-NFX1	canonical	True	1.0	
+ATG16L2	protein_coding	1.00	chr11	76349955	THAP12	protein_coding	1.00	chr11	72843423	4	ATG16L2-THAP12	canonical	True	1.0	
+CCDC77	protein_coding	1.00	chr12	889225	WNK1	protein_coding	1.00	chr12	441772	4	CCDC77-WNK1	canonical	True	1.0	
+ATF7	protein_coding	1.00	chr12	53512053	LYZ	protein_coding	1.00	chr12	69352290	4	ATF7-LYZ	canonical	True	1.0	
+CUX2	protein_coding	1.00	chr12	111217888	SH2B3	protein_coding	1.00	chr12	111418116	4	CUX2-SH2B3	canonical	True	1.0	
+HEATR5A	protein_coding	1.00	chr14	31420549	STRN3	protein_coding	1.00	chr14	31024995	4	HEATR5A-STRN3	canonical	True	0.9000000000000001	
+POLE2	protein_coding	1.00	chr14	50231575	SOS2	protein_coding	1.00	chr14	49655669	4	POLE2-SOS2	canonical	True	1.0	
+ACTR10	protein_coding	1.00	chr14	58207938	PSMA3	protein_coding	1.00	chr14	58246335	4	ACTR10-PSMA3	canonical	False	0.4	Failed to reconstruct fusion transcript
+OTUD7A	protein_coding	1.00	chr22	47037199	TBC1D22A	protein_coding	1.00	chr15	31503690	4	OTUD7A-TBC1D22A	canonical	True	1.0	
+FMN1	protein_coding	1.00	chr15	32765546	SNURF	protein_coding	1.00	chr15	24977775	4	FMN1-SNURF	canonical	True	1.0	
+EEF2K	protein_coding	1.00	chr16	22225658	MARF1	protein_coding	1.00	chr16	15594387	4	EEF2K-MARF1	canonical	True	1.0	
+ERI2	protein_coding	0.60	chr16	23061406	USP31	protein_coding	1.00	chr16	20801600	4	ERI2-USP31	canonical	False	0.4	Failed to reconstruct fusion transcript
+FTO	protein_coding	1.00	chr16	53844156	NLRC5	protein_coding	1.00	chr16	57025465	4	FTO-NLRC5	canonical	True	1.0	
+NFKBID	protein_coding	1.00	chr19	35887680	ZNF585B	protein_coding	1.00	chr19	37207039	4	NFKBID-ZNF585B	canonical	True	0.7	
+TTLL3	protein_coding	1.00	chr19	47064189	ZC3H4	protein_coding	1.00	chr3	9815418	4	TTLL3-ZC3H4	canonical	False	0.4	Failed to reconstruct fusion transcript
+DTD1	protein_coding	1.00	chr20	20712644	RALGAPA2	protein_coding	1.00	chr20	18588054	4	DTD1-RALGAPA2	canonical	True	1.0	
+DVL1	protein_coding	1.00	chr1	1349418	SDF4	protein_coding	1.00	chr1	1216887	3	DVL1-SDF4	canonical	True	0.9	
+HSPG2	protein_coding	1.00	chr1	21937307	UBR4	protein_coding	1.00	chr1	19114810	3	HSPG2-UBR4	canonical	True	0.9	
+C1orf50	protein_coding	1.00	chr1	42774737	SYTL3	protein_coding	1.00	chr6	158768173	3	C1orf50-SYTL3	canonical	True	0.9	
+ANXA4	protein_coding	1.00	chr8	93758482	TMEM67	protein_coding	1.00	chr2	69643815	3	ANXA4-TMEM67	canonical	True	0.9	
+LMAN2L	protein_coding	1.00	chr2	96705929	MRPS5	protein_coding	1.00	chr2	95101852	3	LMAN2L-MRPS5	canonical	True	0.6000000000000001	
+EEF2	protein_coding	1.00	chr19	3985462	TGM4	protein_coding	1.00	chr3	44874608	3	EEF2-TGM4	canonical	True	0.9	
+RGS17	protein_coding	1.00	chr3	177023320	TBL1XR1	protein_coding	1.00	chr6	153044101	3	RGS17-TBL1XR1	canonical	True	0.9	
+NSD1	protein_coding	0.83	chr5	177282581	NUP98	protein_coding	1.00	chr11	3685973	3	NSD1-NUP98	canonical	True	1.0	
+IGF2R	protein_coding	1.00	chr6	160061929	PREP	protein_coding	1.00	chr6	105402844	3	IGF2R-PREP	canonical	True	0.9	
+ARPC1A	protein_coding	1.00	chr7	98890334	TRRAP	protein_coding	1.00	chr7	99326593	3	ARPC1A-TRRAP	canonical	False	0.3	Failed to reconstruct fusion transcript
+LRP5	protein_coding	1.00	chr11	68365562	SRPK2	protein_coding	1.00	chr7	105116383	3	LRP5-SRPK2	canonical	True	0.9	
+CTNNA3	protein_coding	1.00	chr10	67922489	HERC4	protein_coding	1.00	chr10	67219607	3	CTNNA3-HERC4	canonical	True	0.9	
+HERC4	protein_coding	1.00	chr10	67922489	RUFY2	protein_coding	1.00	chr10	68365172	3	HERC4-RUFY2	canonical	False	0.3	Failed to reconstruct fusion transcript
+AHNAK	protein_coding	1.00	chr11	62515902	DPF2	protein_coding	1.00	chr11	65344758	3	AHNAK-DPF2	canonical	True	0.8	
+NADSYN1	protein_coding	1.00	chr11	77474062	PAK1	protein_coding	1.00	chr11	71453204	3	NADSYN1-PAK1	canonical	True	0.9	
+ARMH4	protein_coding	1.00	chr14	58001114	KIAA0586	protein_coding	1.00	chr14	58444273	3	ARMH4-KIAA0586	canonical	True	0.9	
+FMN1	protein_coding	1.00	chr15	32765546	SNRPN	protein_coding	1.00	chr15	24914011	3	FMN1-SNRPN	canonical	False	0.3	Failed to reconstruct fusion transcript
+EIF5A	protein_coding	1.00	chr17	759329	GLOD4	protein_coding	1.00	chr17	7311947	3	EIF5A-GLOD4	canonical	True	0.9	
+CRK	protein_coding	1.00	chr17	2304543	SRR	protein_coding	1.00	chr17	1421873	3	CRK-SRR	canonical	False	0.3	Failed to reconstruct fusion transcript
+CRK	protein_coding	1.00	chr17	2303785	SMG6	protein_coding	1.00	chr17	1420692	3	CRK-SMG6	canonical	True	0.9	
+AFMID	protein_coding	1.00	chr17	78202704	C17orf99	protein_coding	1.00	chr17	78151496	3	AFMID-C17orf99	canonical	False	0.3	Failed to reconstruct fusion transcript
+NKRF	protein_coding	1.00	chrX	119589351	UBE2A	protein_coding	1.00	chrX	119583125	3	NKRF-UBE2A	canonical	True	0.9	
+BZW1	protein_coding	1.00	chr2	202911673	WDR12	protein_coding	1.00	chr2	200811911	2	BZW1-WDR12	canonical	True	0.8	
+CCDC13	protein_coding	1.00	chr3	49277831	USP4	protein_coding	1.00	chr3	42758124	2	CCDC13-USP4	canonical	True	0.8	
+ELF1	protein_coding	1.00	chr3	177023320	TBL1XR1	protein_coding	1.00	chr13	40993214	2	ELF1-TBL1XR1	canonical	True	0.8	
+AJM1	protein_coding	1.00	chr9	136546043	NOTCH1	protein_coding	1.00	chr9	136847785	2	AJM1-NOTCH1	canonical	True	0.8	
+KCNQ1	protein_coding	1.00	chr11	2662077	TSPAN32	protein_coding	1.00	chr11	2308736	2	KCNQ1-TSPAN32	canonical	True	0.8	
+DNAH10	protein_coding	1.00	chr12	123767618	PPP1R12A	protein_coding	1.00	chr12	79773571	2	DNAH10-PPP1R12A	canonical	True	0.8	
+FGF7	protein_coding	1.00	chr15	49483151	GALK2	protein_coding	1.00	chr15	49329738	2	FGF7-GALK2	canonical	True	0.8	
+EWSR1	protein_coding	1.00	chr15	67164893	SMAD3	protein_coding	1.00	chr22	29269370	2	EWSR1-SMAD3	canonical	True	1.0	
+LRRC37B	protein_coding	1.00	chr17	32024710	ZNF207	protein_coding	1.00	chr17	32351104	2	LRRC37B-ZNF207	canonical	True	0.5	
+ACTN4	protein_coding	1.00	chr19	35871235	APLP1	protein_coding	1.00	chr19	38717086	2	ACTN4-APLP1	canonical	True	0.8	
+MRTFA	protein_coding	1.00	chr22	40410291	SCGB1C1	protein_coding	1.00	chr11	193889	2	MRTFA-SCGB1C1	canonical	True	0.8	

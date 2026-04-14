@@ -1,0 +1,6 @@
+LeftGene	LeftBiotype	LeftScore	LeftChromosome	LeftBreakpoint	RightGene	RightBiotype	RightScore	RightChromosome	RightBreakpoint	SupportingReads	FusionName	Class	Valid	Confidence	Reasons
+DIAPH3	protein_coding	1.00	chr13	59666847	RPS6KB1	protein_coding	1.00	chr17	59893121	5	DIAPH3-RPS6KB1	canonical	True	0.8	
+KRT8	protein_coding	1.00	chr12	52897192	SPTSSB	protein_coding	1.00	chr3	161345773	4	KRT8-SPTSSB	canonical	True	0.7	
+ARMCX3	protein_coding	1.00	chrX	101625021	TUG1	protein_coding	1.00	chr22	30978355	4	ARMCX3-TUG1	canonical	True	1.0	
+H3-3B	protein_coding	1.00	chr3	161344804	SPTSSB	protein_coding	1.00	chr17	75778563	3	H3-3B-SPTSSB	canonical	True	0.6000000000000001	
+BCAS3	protein_coding	1.00	chr17	61392827	BCAS4	protein_coding	1.00	chr20	50795050	2	BCAS3-BCAS4	canonical	True	0.8	
